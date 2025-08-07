@@ -1,0 +1,106 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Ra mắt sách "Chạm tới tâm hồn"</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<div id="wrapper">
+
+
+			<header id="header">
+				<div class="logo">
+					<span class="icon fa-book"></span>
+				</div>
+				<div class="content">
+					<div class="inner">
+						<h1>Ra mắt sách "Chạm tới tâm hồn"</h1>
+						<p>Tham gia buổi ra mắt sách đầy cảm xúc cùng tác giả Minh Tâm - 19h00, ngày 30/08/2025, tại Đường Sách TP.HCM.</p>
+						<div id="countdown" style="font-weight:bold; font-size: 1.2em; margin-top: 20px;"></div>
+					</div>
+				</div>
+				<nav>
+					<ul>
+						<li><a href="#intro">Giới thiệu</a></li>
+						<li><a href="#contact">Đăng ký</a></li>
+					</ul>
+				</nav>
+			</header>
+			<div id="main">
+				<article id="intro">
+    <h2 class="major">Giới thiệu</h2>
+    <span class="image main">
+        <img src="<img src="https://www.vinaprint.vn/wp-content/uploads/2023/01/poster-ra-mat-sach-4.jpeg" alt="su-kien.jpg">
+    </span>
+    <p>“Chạm tới tâm hồn” là cuốn sách đầu tay của tác giả Minh Tâm, mang lại những dòng cảm xúc chân thực về hành trình chữa lành, yêu thương và sống trọn vẹn.</p>
+    <p>Sự kiện ra mắt sẽ diễn ra vào lúc <strong>19h00, ngày 30/08/2025</strong> tại <strong>Đường Sách TP.HCM</strong>. Bạn sẽ có cơ hội giao lưu cùng tác giả, ký tặng sách và nhận những phần quà hấp dẫn.</p>
+</article>
+				<article id="contact">
+					<h2 class="major">Đăng ký tham gia</h2>
+					<form method="post" action="#">
+						<div class="fields">
+							<div class="field">
+								<label for="name">Họ và tên</label>
+								<input type="text" name="name" id="name" placeholder="Nguyễn Văn A" required />
+							</div>
+							<div class="field">
+								<label for="email">Email</label>
+								<input type="email" name="email" id="email" placeholder="example@gmail.com" required />
+							</div>
+							<div class="field">
+								<label for="message">Lời nhắn (tuỳ chọn)</label>
+								<textarea name="message" id="message" rows="4" placeholder="Tôi rất mong chờ được tham dự!"></textarea>
+							</div>
+						</div>
+						<ul class="actions">
+							<li><input type="submit" value="Gửi đăng ký" class="primary" /></li>
+							<li><input type="reset" value="Xoá" /></li>
+						</ul>
+					</form>
+					<ul class="icons">
+						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+					</ul>
+				</article>
+
+			</div>
+			<footer id="footer">
+				<p class="copyright">&copy; Minh Tâm Books. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+			</footer>
+		</div>
+		<div id="bg"></div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script>
+			function updateCountdown() {
+				const targetDate = new Date("2025-08-30T19:00:00").getTime();
+				const now = new Date().getTime();
+				const distance = targetDate - now;
+
+				if (distance < 0) {
+					document.getElementById("countdown").innerHTML = "Sự kiện đã diễn ra!";
+					return;
+				}
+
+				const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+				const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+				const minutes = Math.floor((distance / (1000 * 60)) % 60);
+				const seconds = Math.floor((distance / 1000) % 60);
+
+				document.getElementById("countdown").innerHTML = 
+					`Còn lại: ${days} ngày ${hours} giờ ${minutes} phút ${seconds} giây`;
+			}
+
+			setInterval(updateCountdown, 1000);
+		</script>
+
+	</body>
+</html>
